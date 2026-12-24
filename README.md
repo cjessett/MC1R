@@ -86,6 +86,8 @@ Despite viral claims that redheads automatically need "20% more anesthesia," cli
   * [Local anesthetic duration linked to MC1R genotype R151C/R160W (2025 / PubMed 40126997)](https://pubmed.ncbi.nlm.nih.gov/40126997/)
   * [Narrative review on red hair, MC1R variants, pain, and anesthetics (PMC11204720)](https://nih.gov)
 
+
+
 ### Week 3: Exploring the AI Toolset (Zero-Code Sandboxes)
 **Pathway Anchor:** Mapping each AI model to a specific biological layer on the MC1R diagram.
 
