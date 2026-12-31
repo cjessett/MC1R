@@ -68,9 +68,9 @@ Despite viral claims that redheads automatically need "20% more anesthesia," cli
 ### Week 1: GPCRs, G-Protein Switching & Ion Channel Gating
 **Pathway Anchor:** Branches 1A & 1B ($G_s$ vs. $G_i$ signaling and kinase phosphorylation of $K_v$/$Na_v$ channels).
 
-* [ ] **Watch:** [Khan Academy – G-Protein Coupled Receptors](https://khanacademy.org) (13 min overview of $G_s$, $G_i$, and second messengers).
-* [ ] **Read:** [Khan Academy – Signal Perception](https://khanacademy.org) (focus on how receptor shape changes trigger intracellular cascades).
-* [ ] **Practice:** [Khan Academy – Changes in Signal Transduction Pathways](https://khanacademy.org) (mentally substitute `MC1R` `R151C`/`R160W` as the loss-of-function receptor).
+* [ ] **Watch:** [Khan Academy – G-Protein Coupled Receptors](https://www.khanacademy.org/test-prep/mcat/cells/cell-cell-interactions/v/g-protein-coupled-receptors) (13 min overview of $G_s$, $G_i$, and second messengers).
+* [ ] **Read:** [Khan Academy - Cell Signaling] (https://www.khanacademy.org/science/biology/cell-signaling/mechanisms-of-cell-signaling/v/example-of-signal-transduction-pathway) (focus on how receptor shape changes trigger intracellular cascades).
+* [ ] **Practice:** [Khan Academy – Changes in Signal Transduction Pathways](https://www.khanacademy.org/science/ap-biology/cell-communication-and-cell-cycle/signal-transduction/v/activation-and-inhibition-of-signal-transduction-pathways) (mentally substitute `MC1R` `R151C`/`R160W` as the loss-of-function receptor).
 * [ ] **Concept Check:** Explain why p38α MAPK phosphorylation of $I_A$ potassium channels makes a sensory neuron fire faster (*Hint: $I_A$ acts as a subthreshold electrical brake; shifting its inactivation curve removes that brake*).
 
 ### Week 2: Primary Literature on MC1R, Pain & Lidocaine
